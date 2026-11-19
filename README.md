@@ -1,8 +1,8 @@
 # Hi, I'm Antonio（凌俊豪）
 
-Front-end engineer with nearly 3 years of experience in enterprise Angular architecture, also working across the Vue / Nuxt ecosystem. Instructor at Hexschool, and I write down what I learn on my blog, [antonio-ling.com](https://antonio-ling.com).
+Software engineer with nearly 3 years of experience in enterprise Angular architecture, also working across the Vue / Nuxt ecosystem. Instructor at Hexschool, and I write down what I learn on my blog, [antonio-ling.com](https://antonio-ling.com).
 
-前端工程師，近 3 年 Angular 企業級架構經驗，也橫跨 Vue / Nuxt 生態系。目前也在六角學院擔任講師，喜歡把學到的東西寫下來，經營技術部落格 [antonio-ling.com](https://antonio-ling.com)。
+軟體工程師，近 3 年 Angular 企業級架構經驗，也橫跨 Vue / Nuxt 生態系。目前也在六角學院擔任講師，喜歡把學到的東西寫下來，經營技術部落格 [antonio-ling.com](https://antonio-ling.com)。
 
 ## Tech Stack｜技術
 
