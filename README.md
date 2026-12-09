@@ -49,12 +49,12 @@ Talks｜演講：
 ## GitHub Stats｜GitHub 統計
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LING-JUN-HAO&theme=github_dark&hide_border=true">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=LING-JUN-HAO&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg">
+  <img alt="GitHub stats" src="./profile-summary-card-output/github/3-stats.svg">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LING-JUN-HAO&layout=compact&theme=github_dark&hide_border=true">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LING-JUN-HAO&layout=compact&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg">
+  <img alt="Top languages" src="./profile-summary-card-output/github/2-most-commit-language.svg">
 </picture>
 
 ## Contact｜聯絡我
